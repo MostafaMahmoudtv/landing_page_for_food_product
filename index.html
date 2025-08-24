@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Background stars */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("./25726625_2203_w026_n002_1497b_p1_1497.jpg") repeat;
+      z-index: -1;
+      background-position: center;
+    }
+
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff5722;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff5722;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 280px;
+      margin-bottom: 30px;
+    }
+
+    .hero-text h1 {
+      font-size: 55px;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      margin-bottom: 25px;
+      color: #ccc;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      margin-right: 15px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    .btn-order {
+      background: #ff5722;
+      color: white;
+    }
+
+    .btn-order:hover {
+      background: #e64a19;
+    }
+
+    .btn-view {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+    .btn-view:hover {
+      background: white;
+      color: black;
+    }
+
+    .hero-img {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero img {
+      max-width: 720px;
+      width: 100%;
+      border-radius: 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    /* Responsive styles */
+    @media (max-width: 992px) {
+      .hero-text h1 {
+        font-size: 40px;
+      }
+      .hero-text p {
+        font-size: 14px;
+      }
+      .hero {
+        padding: 60px 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .logo{
+        margin: auto;
+
+      }
+         nav {
+        margin: auto;
+        margin-top: 10px;
+    }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text {
+        max-width: 100%;
+        margin-bottom: 20px;
+      }
+      .hero-img {
+        margin-top: 81px;
+      }
+      .hero-text h1 {
+        font-size: 32px;
+      }
+      .btn {
+        margin: 10px 5px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-text h1 {
+        font-size: 26px;
+       
+      }
+      .hero-text p {
+        font-size: 13px;
+      }
+      .btn {
+        width: 100%;
+        margin: 8px 0;
+      }
+    }
+    .container{
+        max-width: 1200px;
+        margin: auto;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+      <header>
+    <div class="logo">My Burger</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+      <a href="#">Shop</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Grilled Chicken</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Sapiente nulla, esse fugiat in expedita pariatur obcaecati 
+        cum omnis neque est cupiditate.</p>
+      <button class="btn btn-order">Order Now</button>
+      <button class="btn btn-view">View More</button>
+    </div>
+    <div class="hero-img">
+      <img src="./Untitled design (1).png" alt="Burger">
+    </div>
+  </section>
+</div>
+</body>
+</html>
